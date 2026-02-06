@@ -1,0 +1,16 @@
+[
+  {
+    "orderNumber": "ORDER-1-011224-00001",
+    "customerId": 1,
+    "customerName": "Budi",
+    "items": [{ "name": "Laptop", "qty": 1 }],
+    "status": "Dikirim ke customer"
+  },
+  {
+    "orderNumber": "ORDER-2-011224-00001",
+    "customerId": 2,
+    "customerName": "Andi",
+    "items": [{ "name": "Mouse", "qty": 2 }],
+    "status": "Dikirim ke customer"
+  }
+]

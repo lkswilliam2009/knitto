@@ -1,0 +1,10 @@
+{
+  "orderNumber": "ORDER-1-011224-00001",
+  "customerId": 1,
+  "customerName": "Budi",
+  "items": [
+    { "name": "Laptop", "qty": 1 }
+  ],
+  "status": "Dikirim ke customer",
+  "createdAt": "2026-02-04T08:10:00.000Z"
+}

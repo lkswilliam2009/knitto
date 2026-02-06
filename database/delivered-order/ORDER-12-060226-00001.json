@@ -1,0 +1,7 @@
+{
+  "orderNumber": "ORDER-12-060226-00001",
+  "status": "Dikirim ke customer",
+  "createdAt": "2026-02-06T02:45:43.854Z",
+  "customerId": 12,
+  "productId": 3
+}
